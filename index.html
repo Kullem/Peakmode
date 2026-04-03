@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PeakMode – Productivity & Habit Tracker</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header class="hero">
+
+<img src="logo.png" class="logo">
+
+<h1>PeakMode</h1>
+
+<p class="subtitle">
+Two productivity apps. One goal: help you reach your peak.
+</p>
+
+</header>
+
+
+<div class="app-switcher">
+
+<button class="switch-btn active" onclick="showApp('app1')">PeakMode-Tasks</button>
+
+<button class="switch-btn" onclick="showApp('app2')">PeakMode-Schedule</button>
+
+</div>
+
+
+<div class="app-container">
+
+<div id="app1" class="app-screen active">
+
+<section class="container">
+
+<h2 class="section-title">PeakMode-Tasks</h2>
+
+<p class="section-sub">
+A productivity system combining tasks, habits and social motivation.
+</p>
+
+<div class="features">
+
+<div class="card">
+
+<img src="tasks.png">
+
+<h3>Tasks</h3>
+
+<p>Organize your daily tasks and stay focused on what matters most.</p>
+
+</div>
+
+
+<div class="card">
+
+<img src="habits.png">
+
+<h3>Habit Tracker</h3>
+
+<p>Build strong habits with streak tracking and daily check-ins.</p>
+
+</div>
+
+
+<div class="card">
+
+<img src="reviews.png">
+
+<h3>Progress Reviews</h3>
+
+<p>Weekly, monthly and yearly reviews help you understand your growth.</p>
+
+</div>
+
+
+<div class="card">
+
+<img src="friends.png">
+
+<h3>Friends & Leaderboard</h3>
+
+<p>Compete with friends and stay motivated together.</p>
+
+</div>
+
+
+<div class="card">
+
+<img src="achievements.png">
+
+<h3>Achievements</h3>
+
+<p>Unlock achievements and track your milestones.</p>
+
+</div>
+
+
+<div class="card">
+
+<img src="calendar.png">
+
+<h3>Smart Calendar</h3>
+
+<p>Visualize your productivity with calendar history and activity tracking.</p>
+
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+
+<div id="app2" class="app-screen">
+
+<section class="container">
+
+<h2 class="section-title">PeakMode-Schedule</h2>
+
+<p class="section-sub">
+A productivity system with a detaild Calendar and planningtools.
+</p>
+
+<div class="features">
+
+<div class="card">
+
+<img src="pm2_feature1.png">
+
+<h3>Plan your day effortlessly</h3>
+
+<p>Organize your schedule with a powerful calendar. Plan meetings, tasks and important events in one place.</p>
+
+</div>
+
+
+<div class="card">
+
+<img src="pm2_feature2.png">
+
+<h3>Stay on top of your tasks</h3>
+
+<p>Create tasks, track your progress and stay productive every day with simple task management.</p>
+
+</div>
+
+
+<div class="card">
+
+<img src="pm2_feature3.png">
+
+<h3>Stay motivated with Leaderboards</h3>
+
+<p>Complete tasks, earn points and compete with others to stay motivated and productive.</p>
+
+</div>
+
+
+<div class="card">
+
+<img src="pm2_feature4.png">
+
+<h3>Insights</h3>
+
+<p>Visual insights into your consistency and growth with a heat-map.</p>
+
+</div>
+
+
+<div class="card">
+
+<img src="pm2_feature5.png">
+
+<h3>Track your day live</h3>
+
+<p>Plan your day and follow the schedule live.</p>
+
+</div>
+
+
+<div class="card">
+
+<img src="pm2_feature6.png">
+
+<h3>Task blocks</h3>
+
+<p>Create specific task-blocks to follow once, daily or weekly</p>
+
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+</div>
+
+
+<section class="youtube">
+
+<h2 class="section-title">Follow PeakMode</h2>
+
+<p class="section-sub">
+Updates, tutorials and productivity tips.
+</p>
+
+<p>YouTube: <a class="white" href="https://www.youtube.com/@PeakModeElite">@PeakModeElite</a></p>
+
+</section>
+
+<footer>
+
+<p>PeakMode Productivity App</p>
+
+<p>Support: motivationplatform.org@gmail.com</p>
+
+<p>YouTube: PeakMode</p>
+
+</footer>
+
+
+
+<script>
+
+function showApp(appId){
+
+document.querySelectorAll(".app-screen").forEach(screen=>{
+screen.classList.remove("active")
+})
+
+document.getElementById(appId).classList.add("active")
+
+document.querySelectorAll(".switch-btn").forEach(btn=>{
+btn.classList.remove("active")
+})
+
+event.target.classList.add("active")
+
+}
+
+</script>
+
+
+</body>
+
+</html>
